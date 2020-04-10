@@ -22,4 +22,4 @@
 1. 直接在GitHub [LAILAB-CAU/lab-docs](https://github.com/xinbeibei/lab-docs/wiki)线上编辑器修改
 2. 把Lailab wiki clone 到本地修改.md 文件, commit 修改后, push 这些修改。如果push没有权限,可联系管理员。
 
-    $ git clone git@github.com/xinbeibei/lab-docs.git lab-wiki
+    $ git clone git@github.com/xinbeibei/lab-docs.wiki.git lab-wiki
