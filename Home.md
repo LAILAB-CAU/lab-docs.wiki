@@ -2,7 +2,7 @@
 
 计算资源:
  - [[并行]]: 我们的并行节点
- - [[pang节点]]: 
+ - [[pang节点]]: 我们的pang节点
  - [[3008服务器]]: 
  - [[GPU服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
  
