@@ -1,10 +1,13 @@
 ## 目录
 
-计算资源:
- - [[并行]]: 我们的并行节点
- - [[pang节点]]: 我们的pang节点
- - [[3008服务器]]: 
- - [[GPU服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
+计算:
+ - [[计算平台选择]]: 不同平台适合不同计算需求
+ - [[使用slurm]]: slurm 是什么
+ - [[计算资源]]
+    - [[并行]]: 我们的并行节点
+    - [[pang节点]]: 我们的pang节点
+    - [[3008服务器]]: 
+    - [[GPU服务器]]: Links to Google's Code Styleguides which should be roughly adopted in the lab.
  
 玉米相关信息:
  - [[Maize Genome Resources]]: An index of maize genome resources.
