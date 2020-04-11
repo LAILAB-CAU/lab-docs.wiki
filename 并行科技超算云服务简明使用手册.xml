@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Created from PDF via Acrobat SaveAsXML -->
+<!-- Mapping Table version: 28-February-2003 -->
+<TaggedPDF-doc>
+<?xpacket begin='﻿' id='W5M0MpCehiHzreSzNTczkc9d'?>
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.6-c016 91.163616, 2018/10/29-16:58:49        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description rdf:about=""
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+            xmlns:pdfx="http://ns.adobe.com/pdfx/1.3/"
+            xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+            xmlns:pdf="http://ns.adobe.com/pdf/1.3/">
+         <dc:format>xml</dc:format>
+         <dc:creator>
+            <rdf:Seq>
+               <rdf:li>paratera</rdf:li>
+            </rdf:Seq>
+         </dc:creator>
+         <dc:description>
+            <rdf:Alt>
+               <rdf:li xml:lang="x-default"/>
+            </rdf:Alt>
+         </dc:description>
+         <dc:title>
+            <rdf:Alt>
+               <rdf:li xml:lang="x-default"/>
+            </rdf:Alt>
+         </dc:title>
+         <pdfx:Comments/>
+         <pdfx:Company/>
+         <pdfx:SourceModified>D:20181112150216+07'02'</pdfx:SourceModified>
+         <xmp:CreateDate>2018-11-12T15:02:16+07:00</xmp:CreateDate>
+         <xmp:CreatorTool>WPS Office</xmp:CreatorTool>
+         <xmp:ModifyDate>2018-11-12T15:02:16+07:00</xmp:ModifyDate>
+         <pdf:Keywords/>
+         <pdf:Producer/>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>
+<?xpacket end='r'?>
+<bookmark-tree>
+<bookmark title="1 并行®超算云服务简介">
+<destination structID="LinkTarget_183"/>
+</bookmark>
+<bookmark title="2 并行®超算云服务登陆超算">
+<destination structID="LinkTarget_184"/>
+</bookmark>
+<bookmark title="2.1 内部集成的webssh">
+<destination structID="LinkTarget_185"/>
+</bookmark>
+<bookmark title="2.2 第三方登录软件">
+<destination structID="LinkTarget_186"/>
+</bookmark>
+<bookmark title="3 并行®超算云服务文件传输">
+<destination structID="LinkTarget_187"/>
+</bookmark>
+<bookmark title="3.1 WinSCP">
+<destination structID="LinkTarget_188"/>
+</bookmark>
+<bookmark title="3.2 并行快传">
+<destination structID="LinkTarget_189"/>
+</bookmark>
+<bookmark title="4 并行®超算云服务作业提交">
+<destination structID="LinkTarget_190"/>
+</bookmark>
+<bookmark title="4.1 命令行提交作业">
+<destination structID="LinkTarget_190"/>
+</bookmark>
+<bookmark title="4.2 集成界面提交作业">
+<destination structID="LinkTarget_191"/>
+</bookmark>
+<bookmark title="4.3 一些商业软件作业提交">
+<destination structID="LinkTarget_192"/>
+</bookmark>
+<bookmark title="5 并行®超算云服务其他功能">
+<destination structID="LinkTarget_193"/>
+</bookmark>
+<bookmark title="5.1配置">
+<destination structID="LinkTarget_194"/>
+<bookmark title="点击并行®超算云服务右上角“配置”选项，可进行语言、SSH加速的更改。">
+<destination structID="LinkTarget_195"/>
+</bookmark>
+<bookmark title="5-1 清理缓存方法">
+<destination structID="LinkTarget_196"/>
+</bookmark>
+</bookmark>
+<bookmark title="5.2关于">
+<destination structID="LinkTarget_197"/>
+</bookmark>
+<bookmark title="5.3注销">
+<destination structID="LinkTarget_198"/>
+<bookmark title="点击并行®超算云服务右上角“注销”选项，退出并行®超算云服务平台。">
+<destination structID="LinkTarget_198"/>
+</bookmark>
+</bookmark>
+<bookmark title="5.4显示桌面">
+<destination structID="LinkTarget_199"/>
+<bookmark title="点击并行®超算云服务左上角空白处，有一个隐藏按钮“显示桌面”图标（见5-1），点击此按钮可显示并行®">
+<destination structID="LinkTarget_199"/>
+</bookmark>
+<bookmark title="5-2 显示桌面按钮图标">
+<destination structID="LinkTarget_200"/>
+</bookmark>
+</bookmark>
+<bookmark title="5.5联系客服">
+<destination structID="LinkTarget_201"/>
+<bookmark title="使用手机，扫描并行®超算云服务面右下角“微信客服”二维码，加客服好友。7*24在线支持为您服务。">
+<destination structID="LinkTarget_202"/>
+</bookmark>
+<bookmark title="扫描“超算云服务公众号”二维码，添加公众号，能够及时收到超算系统的通知和报警消息，公众号关注方式请访">
+<destination structID="LinkTarget_203"/>
+</bookmark>
+<bookmark title="https://mp.weixin.qq.com/s/smN-HxnXulhJ0myRblC5bg">
+<destination structID="LinkTarget_204"/>
+</bookmark>
+</bookmark>
+</bookmark-tree>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<Part>
+<H1>并行®超算云服务简明使用手册</H1>
+
+<P>（2018冬季版）</P>
+
+<P>北京并行科技股份有限公司</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<Sect>
+<H1>目录 </H1>
+
+<P>
+<Link>1并行 ®超算云服务简介 ...................................................................................1 </Link>
+
+<Link>2并行 ®超算云服务登陆超算 .................................................................................................. 1 </Link>
+
+<Link>2.1内部集成的 webssh..............................................................................................................2 </Link>
+
+<Link>2.2第三方登录软件 ...................................................................................................................2 </Link>
+
+<Link>3并行 ®超算云服务文件传输 .................................................................................................. 4 </Link>
+
+<Link>3.1WinSCP..................................................................................................................................4 </Link>
+
+<Link>3.2并行快传 ...............................................................................................................................6 </Link>
+
+<Link>4并行 ®超算云服务作业提交 .................................................................................................. 8 </Link>
+
+<Link>4.1命令行提交作业 ...................................................................................................................8 </Link>
+
+<Link>4.2集成界面提交作业 ...............................................................................................................8 </Link>
+
+<Link>4.3一些商业软件作业提交 .......................................................................................................9 </Link>
+
+<Link>5并行 ®超算云服务其他功能 .................................................................................................11 </Link>
+
+<Link>5.1配置 ......................................................................................................................................11 </Link>
+
+<Link>5.2关于 ......................................................................................................................................11 </Link>
+
+<Link>5.3注销 ......................................................................................................................................11 </Link>
+
+<Link>5.4显示桌面 ..............................................................................................................................11 </Link>
+
+<Link>5.5联系客服 ..............................................................................................................................12 </Link>
+</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<Sect>
+<H3 id="LinkTarget_183">1并行 ®超算云服务简介</H3>
+
+<P>并行 ®超算云服务是使用最新 HTML5技术开发的新一代超算用户使用界面，可以直通国内各大超算以及自己的私有云系统，具有高速稳定的链路，开通快、登陆快、操作快、传输快、计算快、分析快等特点，无需使用 VPN，一键点击登陆超算，给用户使用超算资源提供良好的体验。温馨提示： </P>
+
+<P>点击链接 
+<Link>https://cloud.paratera.com/</Link>
+下载安装客户端 </P>
+
+<L>
+<LI>通过联系销售获得并行账号（登录并行 ®超算云服务的账号）和超算账号，之后我们会将您的并行账号和密码、超算账号和密钥以及可以使用的队列分区以邮件方式发送给您。按照后面小节提供的方法即可方便快捷使用超算资源。 </LI>
+
+<LI>一般用户登陆并行 ®超算云服务后，默认已经绑定可以使用的超算账号；如果您有多个超算账号，可以在并行 ®超算云服务中点击超算账号管理器图标（ 1-1(a)）进行账号绑定。以 cngrid2005账号为例说明：</LI>
+</L>
+
+<P>打开账户管理，点“添加”，弹出如下界面：超算中心选择 CG2；超算登录名是超算账号（此处填 pg2005）；上传秘钥文件（秘钥文件一般在为您发送的账号开通邮件附件里）；点提交即可绑定。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_1.jpg"/>
+</Figure>
+
+<P>(a) (b) (c)图 1-1账号管理器 (a)为图标； (b),(c)为添加超算账号流程图 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_184">2并行 ®超算云服务登陆超算</H3>
+
+<P>并行 ®超算云服务提供多种登陆超算的方法 ,包括内部集成的 webssh和第三方登录软件： Putty、Xshell、secureCRT。温馨提示：</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<P>使用 Putty有多种链路可供选择，可选择网络延迟最小的链路登录超算。如果您支持 ipv6网络，可以用 window客户端版本并行 ®超算云服务中的 Putty图标（见图 2-1 (a)）通过并行专线登录超算，以提高速度，节省流量。 </P>
+
+<Sect>
+<H3 id="LinkTarget_185">2.1内部集成的 webssh</H3>
+
+<P>登录并行 ®超算云服务后，会看到界面上有 SSH的默认图标，见图 2-1 (b)，鼠标左击图标即可登录相应的超算。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_2.jpg"/>
+</Figure>
+
+<P>(a)（b）图 2-1并行 ®超算云服务登录超算界面图标： (a) Putty图标； (b) SSH图标 </P>
+</Sect>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_186">2.2第三方登录软件</H3>
+
+<P>并行 ®超算云服务自带 Putty客户端，登录并行 ®超算云服务后，会看到界面上有默认图标，见图 2-1 (a)，鼠标左击图标，选择延迟最小的链路，即可登录相应的超算。温馨提示： </P>
+
+<L>
+<L>
+<LI>如果 putty过久未操作自动掉线，可选择【 Connection】— Seconds between keepalives (0 to turn off)为 60 </LI>
+
+<LI>• Putty配置选项设置 </LI>
+</L>
+
+<LI>
+<Lbl>(1)首先在 </Lbl>
+
+<LBody>Putty主窗口上方右击，选择【 Change Settings】打开配置窗口，按下图方法进行字体和大小的设置；</LBody>
+</LI>
+
+<LI>
+<Lbl>(2)选择【 </Lbl>
+
+<LBody>Session】—【登录并行 ®超算云服务的账号】—【 Save】—【 Apply】；以后新开的 Putty窗口都会采用本次设置的参数。</LBody>
+</LI>
+</L>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_3.jpg"/>
+1234</Figure>
+
+<P>图 2-2 Putty更改字体设置图 2-3 Putty配置选项设置</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_4.jpg"/>
+</Figure>
+
+<P>注意事项：</P>
+
+<P>（1）此方法针对 2.4.0stable及以上版本生效，对于比 2.4stable低的版本该设置方法</P>
+
+<P>只对当前设置的窗口生效，新开的窗口需要再次设置，不具有永久保存功能，为了使用</P>
+
+<P>方便建议您更新并行 ®超算云服务版本至少到 2.4.0stable版。</P>
+
+<P>（2）设置永久保存功能时，并行 ®超算云服务桌面里的 Putty只能开一个窗口，如</P>
+
+<P>果开的窗口多余一个会导致所选的设置对从并行 ®超算云服务桌面里新打开的 Putty窗口</P>
+
+<P>不生效。 </P>
+
+<P>如果习惯使用 Xshell、secureCRT等其他第三方登录软件（以 Xshell为例说明），可以点击并行 ®超算云服务桌面上的应用软件中心图标，安装相应的软件，之后会在桌面上生成相应的图标，选择自己本地 Xshell的文件，即可使用 Xshell登录超算。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_5.jpg"/>
+</Figure>
+
+<P>图 2-4 Xshell配置 </P>
+
+<P>对于网络较卡的用户，可点击【配置】中【启用 SSH加速】，能改善使用 Putty等第三方 ssh工具时的体验</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<P>如果您支持 ipv6网，可以使用并行专线，提高速度 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_187">3并行 ®超算云服务文件传输</H3>
+
+<P>要想实现本地与超算间的文件传输，可选择并行 ®超算云服务桌面的 WinSCP、并行快传。 </P>
+
+<Sect>
+<H3 id="LinkTarget_188">3.1WinSCP </H3>
+
+<P>WinSCP传输工具 (仅 Windows版)；智能接入点选择，自动根据速度 /带宽占用率选择最佳接入点。使用方法： 1、登录并行 ®超算云服务后，左击并行 ®超算云服务界面上默认的 WinSCP图标（见图 3-1），选择最优链路（自动）连接登陆 2、拖拽文件进行文件传输</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_6.jpg"/>
+</Figure>
+
+<P>图 3-1WinSCP图标温馨提示： </P>
+
+<P>并行 ®超算云服务 WinSCP功能仅限于 Windows系统，其他系统要传输可以使用 linux</P>
+
+<P>版或 MAC版的 ParaAPP，下载链接： 
+<Link>https://www.paratera.com/downloads/softwares#paraapp</Link>
+（下载界面见图 3-2）</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_7.jpg"/>
+</Figure>
+
+<P>图 3-2linux版和 MAC版的 ParaAPP下载界面</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<P>目前 ParaAPP支持在 CG2超算上 ln1, ln2和 ln4和一些超算数据互传，以 CG2超算和广</P>
+
+<P>州超算同步方法为例说明，使用方法如下： </P>
+
+<P>pg2004@ln1%pg2 ~]$papp_cloud rsync -i pp214.idpp214@gz:/HOME/pp214/soft ./</P>
+
+<P>上面示例表示将广州超算 pp214用户的 /HOME/pp214/soft目录（也可以是某个文件）同步到 PG2004用户的当前目录下，为避免同步过程由于命令行窗口关闭导致中断，建议与 screen配合使用。同步过程中断后可续传。其他超算同步方法可通过 papp_cloud -h查看帮助。</P>
+
+<Table>
+<TR>
+<TH>jn </TH>
+
+<TH>-济南超算 </TH>
+
+<TH>sce -国家网格 </TH>
+
+<TH>sz </TH>
+
+<TH>-深圳超算 </TH>
+
+<TH>bj </TH>
+
+<TH>-北京市计算中心 </TH>
+</TR>
+
+<TR>
+<TD>cs </TD>
+
+<TD>-长沙超算 </TD>
+
+<TD>gz -广州超算 </TD>
+
+<TD>tj </TD>
+
+<TD>-天津超算 </TD>
+
+<TD>pg1 </TD>
+
+<TD>-ParaGrid1 </TD>
+</TR>
+
+<TR>
+<TD>ll -吕梁超算 </TD>
+
+<TD>pac -PAC </TD>
+
+<TD>wx -无锡超算</TD>
+
+<TD/>
+
+<TD/>
+
+<TD/>
+</TR>
+</Table>
+
+<P>支持 ivp6网络的用户，可以用 window系统下并行 ®超算云服务的 WinScp并行专线进行数据上传和下载，提高传输速度。（并行专线界面见图 3-3）</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_8.jpg"/>
+</Figure>
+
+<P>图 3-3并行专线 </P>
+
+<P>• WinSCP常见问题处理方法 </P>
+
+<P>1) WinSCP刷新快捷键是 Ctrl+r，也可以设置成自动刷新，操作步骤如下： (见图 3-4) <Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_9.jpg"/>
+</Figure>
+1按 Ctrl+Alt+r，使得自动刷新功能呈 turn on状态，（看左下角提示，如果是 turn off</P>
+
+<P>状态，则再按一次）； <Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_10.jpg"/>
+</Figure>
+2点击 preference-勾选 remote-refresh remote panel every，会定期自动刷新。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_11.jpg"/>
+</Figure>
+
+<P>图 3-4WinSCP传输界面 </P>
+
+<P>2）使用并行 ®超算云服务 WinSCP传输文件时，点击“ _”最小化后无法扩大化，不能显示（见图 3-5）：可使用 Tab+Alt键切换到 WinSCP传输界面即可扩大化显示。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_12.jpg"/>
+</Figure>
+
+<P>图 3-5WinSCP传输界面 </P>
+
+<Sect>
+<H3 id="LinkTarget_189">3.2并行快传</H3>
+
+<P>并行快传（图标见 3-6 (a)）采用全新方式传输文件，可以达到用户本地最大带宽，传输速率是普通 WinSCP的 3-4倍，双击并行 ®超算云服务桌面上的并行快传图标 3-6 (a)，即可使用并行快传，使用方法类似 WinSCP，对文件进行拖拽即可实现上传和下载，传输界面见图 3-6 (c)，从中可看到传输文件的传输进度，速度，状态等信息。</P>
+
+<P>如果打开并行快传无法使用，请在命令行执行开通命令，然后重新打开快传进行使用。各超算开通快传命令如下：</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<P>Paragrid 1超算 : </P>
+
+<P>sshc01n03 &quot;PCDS_SHARE_USER=pcds /opt/pcds/public/bin/pcds_auto.sh" </P>
+
+<P>cngrid2超算： </P>
+
+<P>sshln1 &quot;PCDS_SHARE_USER=pcs /opt/pcs/public/bin/pcds_auto.sh&quot;</P>
+
+<P>广州超算： </P>
+
+<P>ssh12.11.70.134 &quot;PCDS_SHARE_USER=paratera_59,paratera_gz /HOME/pp336/para_env/bin/pcds_auto.sh&quot;</P>
+
+<P>长沙超算： </P>
+
+<P>sshln4 &quot;PCDS_SHARE_USER=para50 /vol6/home/para08/para_env/bin/pcds_auto.sh&quot;</P>
+
+<P>无锡超算： </P>
+
+<P>ssh173.0.100.100 &quot;PCDS_SHARE_USER=para052 /home/export/online1/para052/public/bin/pcds _auto.sh&quot;</P>
+
+<P>中科院人工智能平台（ https://ai.sccas.cn）： </P>
+
+<P>sshlogin1 &quot;PCDS_SHARE_USER=scta001 /home/SCTAHOME/scta001/public/bin/pcds_auto.sh" PAC </P>
+
+<P>sshln01 &quot;PCDS_SHARE_USER=pac001 /home/pac001/pcs/public/bin/pcds_auto.sh&quot;深圳超算： NSGG分区 sshgcn04 &quot;PCDS_SHARE_USER=nsgg225_HRP1 /home-gg/users/nsgg225_HRP1/pcs/public/bin /pcds_auto.sh" NSYG分区 sshygcn02 &quot;PCDS_SHARE_USER=nsyg017_HRP1 /home-yg/users/nsyg017_HRP1/pcs/public/bi n/pcds_auto.sh&quot;温馨提示： </P>
+
+<P>您如果上传或下载速度比较慢，可以用并行 ®超算云服务自带的网速测试软件（在应用集市点击安装）进行（图 3-6 (b)）网速测试，并截图给客服，联系我们。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_13.jpg"/>
+</Figure>
+
+<P>(a) (b) (c)图 3-6并行快传与网速测试： (a)并行快传图标； (b)网速测试图标； (c)传输界面 </P>
+
+<P id="LinkTarget_190">并行快传界面内支持对文件进行重命名，编辑，压缩，解压，等操作。右键需要操作的文件即可看到相关功能，点击进行操作。 4并行 ®超算云服务作业提交 4.1命令行提交作业</P>
+
+<P>登录超算书写脚本，通过脚本命令提交作业，具体方法见超算使用指南。 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_191">4.2集成界面提交作业</H3>
+
+<P>并行 ®超算云服务集成了一些软件，可以通过并行 ®超算云服务平台使用。无需登陆超算、无需命令行，只需上传输入文件，选择规模一键提交。集成的软件经过了优化，能够达到最高的计算效率。可以点击“应用集市”图标（见图 4-1），选择您需要的软件，上传相应的软件包，告知客服，我们帮您集成。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_14.jpg"/>
+</Figure>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_15.jpg"/>
+</Figure>
+
+<P>(a) (b)图 4-1应用集市： (a)应用集市图标 (b)应用集市界面</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<P>联系我们帮您集成后，在“应用集市”点相应图标下方的“安装”，即可在并行 ®超算</P>
+
+<P>云服务上添加软件图标（也可以点击“作业中心”，查看可使用的软件），集成作业界面见</P>
+
+<P>图 4-2，使用方法如下： 1.点击软件，上传输入文件，选择规模等参数 2.选择输出路径，进行计算</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_16.jpg"/>
+</Figure>
+
+<P>图 4-2集成作业界面温馨提示： </P>
+
+<P>应用集市还有些关于并行 ®超算云服务的其他软件，您可以点击“应用集市”图标，点击“并行 ®超算云服务”进行安装和卸载（见图 4-3）。其中，“知识库”是关于并行 ®超算云服务的简明使用手册；“计费中心”可查看当前账号机时消费情况。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_17.jpg"/>
+</Figure>
+
+<P>图 4-3应用集市—并行 ®超算云服务界面 </P>
+
+<P>应用集市里的商业软件仅仅是个图标，需要您上传安装包到账号下，联系客服进行安装集成，集成好之后才可以用图形界面提交作业。 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_192">4.3一些商业软件作业提交</H3>
+
+<P>广州超算提供多种商业软件，比如： ANSYS，ABAQUS等，开通商用队列后，您可通过并行 ®超算云服务登陆天河星光平台，避免了传统登陆广州超算商用软件系统的繁琐，并且可以直接图形界面使用软件进行前后处理和计算，节省学习 Linux命令和熟悉超算的时间成本。联系客户经理开通该平台即可在并行 ®超算云服务桌面上生成相应的图标（见图 4-4）。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_18.jpg"/>
+</Figure>
+
+<P>图 4-4商业软件图标使用方法： </P>
+
+<P>1.点击并行 ®超算云服务里的“新天河星光”图标，输入账号，密码登陆星光平台 2.选择需要使用的软件，点击上传输入文件，提交作业 3.在作业列表里，查看作业运行情况（如下图）</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_19.jpg"/>
+</Figure>
+
+<P>图 4-5星光平台</P>
+
+<P>温馨提示： </P>
+
+<P>软件种类和具体使用方法可联系机时客服进行咨询，有些集成软件可能未上线，可以联系客服获取最新消息</P>
+</Sect>
+</Sect>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_193">5并行 ®超算云服务其他功能</H3>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+
+<Sect>
+<H3 id="LinkTarget_194">5.1配置</H3>
+
+<P id="LinkTarget_195">点击并行 ®超算云服务右上角“配置”选项，可进行语言、 SSH加速的更改。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_20.jpg"/>
+</Figure>
+
+<P id="LinkTarget_196">5-1清理缓存方法温馨提示： </P>
+
+<P>您如果在使用并行 ®超算云服务的过程中出现异常，可以通过点击配置里面的清理缓存解决，如果清理缓存后异常还未解决，请联系我们。 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_197">5.2关于</H3>
+
+<P>点击并行 ®超算云服务右上角“配置”选项，可查看当前并行 ®超算云服务版本。 </P>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_198">5.3注销</H3>
+
+<P>点击并行 ®超算云服务右上角“注销”选项，退出并行 ®超算云服务平台。 </P>
+
+<Sect>
+<H3 id="LinkTarget_199">5.4显示桌面</H3>
+
+<P>点击并行 ®超算云服务左上角空白处，有一个隐藏按钮“显示桌面”图标（见 5-1），点击此按钮可显示并行 ®超算云服务的主页面。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_21.jpg"/>
+</Figure>
+
+<P id="LinkTarget_200">5-2显示桌面按钮图标</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_0.jpg"/>
+</Figure>
+</Sect>
+
+<Sect>
+<H3 id="LinkTarget_201">5.5联系客服</H3>
+
+<P id="LinkTarget_202">使用手机，扫描并行 ®超算云服务面右下角“微信客服”二维码，加客服好友。 7*24在线支持为您服务。</P>
+
+<P id="LinkTarget_203">扫描“超算云服务公众号”二维码，添加公众号，能够及时收到超算系统的通知和报警消息，公众号关注方式请访问以下地址： </P>
+
+<P id="LinkTarget_204">https://mp.weixin.qq.com/s/smN-HxnXulhJ0myRblC5bg</P>
+
+<P>温馨提示： </P>
+
+<P>如果您登录并行 ®超算云服务的密码输入错误次数过多，会导致账号被锁，三个小时后会自动解锁，解锁后在登录界面，点击“忘记密码”即可重置密码（见图 5-2）。</P>
+<Figure>
+
+<ImageData src="images/并行科技超算云服务简明使用手册_img_22.jpg"/>
+</Figure>
+
+<P>5-2重置密码界面 </P>
+
+<L>
+<LI>如果想更改并行 ®超算云服务密码，可点击并行 ®超算云服务右上交账号按钮，进行并行 ®超算云服务的密码更改。 </LI>
+
+<LI>并行 ®超算云服务支持老版本自动升级，如果有发布新的版本，在联网条件下打开并行®超算云服务，会收到升级提醒，无需卸载旧版本即可升级为新版本。 </LI>
+
+<LI>并行 ®超算云服务也支持消息推送，您会收到磁盘配额满等提醒，为您使用超算提供更多便捷。</LI>
+</L>
+</Sect>
+</Sect>
+</Sect>
+</Sect>
+</Part>
+</TaggedPDF-doc>
