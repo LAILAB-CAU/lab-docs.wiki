@@ -95,9 +95,10 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
 ```
 
 ## 软件安装
-软件的安装根据软件的来源不一，安装方式迥异。常见的来源包括系统库，C/C++程序，JAVA程序，Github包，已经安装在系统中的和已编译好的可执行文件。
+软件的安装根据软件的来源不一，安装方式迥异。常见的来源包括**系统库，C/C++程序，Java程序，Github包，已经安装在系统中的和已编译好的可执行文件**。另外，有些HPC平台没有root access，无权限安装到系统目录下，一般安装在自己的指定目录下。对于有root access的平台，尽量不要安装在系统目录下。若经过评估，是实验室广泛使用的软件，需要咨询管理员来安装。
 
  - 已编译好的可执行文件
+
     实验室软件硬盘中积累了许多玉米基因组学领域常用软件的可执行文件，如果版本合适，可直接上传到HPC服务器中。目前已存的软件列表如下
       ```
 
@@ -108,6 +109,17 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
       ~/DIR/PROGRAM --help
       ```
 
+ - 已经安装在系统中的包
+    安装软件前可先用如下命令查看软件是否已经由系统管理员安装：
+    ```
+    module avail
+    ```
+    若在列表中，可以通过下面的方式load即可：
+    ```
+    module load PACKAGE
+    ```
+    注：常见的包如`python`和`R`可能有多个版本已经安装在系统中，若默认的软件版本不适合自己的需求，可以load之前的版本，再运行程序。
+    
  - 系统库
     ```
     yum install PACKAGE    下载并安装PACKAGE包（Fedora, RedHat及类似系统）
@@ -117,6 +129,44 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
     which PACKAGE    显示一个可执行文件PACKAGE的完整路径
     ```
  - C/C++ 程序
+    假定软件安装在指定的目录`~/bin`中，常见的程序安装步骤如下：
+    ```
+    wget http://www.best-software-ever.com/thesis-in-a-box.tar.gz      下载软件
+    tar -xvzf thesis-in-a-box.tar.gz   解压缩
+    cd thesis-in-a-box    
+    ./configure --prefix=/home/<username>/bin     指定安装路径
+    make                 编译软件
+    make install         安装软件
+
+    ~/bin/thesis-in-a-box --help   测试安装完成，查看软件帮助
+    ```
+    注：以上是一般的C/C++包安装流程，解压缩文件后往往有README或INSTALL文件，可以先细读，确保上述过程是正确的，有时安装前需要load 一些安装好的包如`gcc`等。此外，上述流程会把二进制文件安装在`~/bin`，如果这个软件需要安装文件到`include/`或者`lib/`，则需要询问全局安装到系统目录下。
+
+ - Java 程序
+    JAVA程序的安装相对简单，因为Java本身是跨平台兼容的。Java在计算机和程序之间创造了一层Java虚拟机（Java virtual machine, JVM），使得任何Java可执行文件(`.jar`)都可以运行，只要有`.jar`文件就可以无需编译，在几乎任何平台运行。以`BEAGLE`为例：
+    ```
+    wget http://faculty.washington.edu/browning/beagle/beagle.jar   下载BEAGLE
+    java -Xmx800m -jar beagle.jar data=data.bgl trait=T2D out=example   按照BEAGLE的指导文件设置参数运行BEAGLE
+    ```
+    由此可见，无需编译可直接运行Java程序。如果源代码含有`build.xml`文件，则只需要在同一目录下运行
+    ```
+    ant compile jar
+    ```
+    即可生成`.jar`文件。`ant`（相当于`make`）的更多用法参考http://ant.apache.org/manual/tutorial-HelloWorldWithAnt.html。
+
+ - Github 包
+    Github包和其他软件不同在于获取方式，只需要克隆（clone)和下载zip包即可，安装方式需参考解压后的安装指引文件，一般在`README.md`。如果Github包更新版本，需要将之前的zip包删除，重新下载安装。举例说明安装PACKAGE包：
+    ```
+    cd ~/softwares    将zip包下载到指定目录，如softwares目录下
+
+    git clone https://github.com/USER/PACKAGE.git     通过clone形式下载
+    或者
+    wget https://github.com/USER/PACKAGE.zip   直接下载zip包
+    unzip PACKAGE.zip
+
+    按照安装指示安装PACKAGE
+    (optional) 将PACKAGE安装好的二进制文件放入软件安装目录下`~/bin`
+    ```
 
 ## 更多资源
 
