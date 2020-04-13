@@ -1,4 +1,5 @@
 ﻿下面仅列举一些常用的命令的参数，可用`COMMAND --help` 查看更多的`COMMAND`的用法。
+
 注：全大写的单词代表命令中用户需替换的字符
 
 ## 登录节点
@@ -55,6 +56,7 @@ find DIR FILE       在DIR中系统搜索文件FILE
 grep PATTERN FILE   将FILE中所有含PATTERN的行输出
 awk   方便对FILE行和列进行一系列查找和输出操作
 sed   查找，替换，限制搜索行范围等
+...
 ```
 
 ## 文件下载
@@ -68,6 +70,7 @@ wget URL   下载URL中的文件，如wget http://molpopgen.org/software/msstats
 scp FILE USERNAME@SERVER:~/DIR    将FILE远程传输到USERNAME@SERVER 下面的~/DIR 目录下
 scp -r DIR1 USERNAME@SERVER:~/DIR2   将DIR1目录远程传输到USERNAME@SERVER 下面的~/DIR2 目录下
 rsync 
+...
 ```
 注：对于特大文件的传输，查看相应平台详细介绍，可能有快捷通道。
 
@@ -82,6 +85,7 @@ tar -cvf FILE.tar FILE1 FILE2 DIR   将FILE1,FILE2,DIR 同时打包为FILE.tar�
 tar -cvfj FILE.tar.bz2 DIR          将DIR打包为FILE.tar.bz2文件
 tar -cvfz FILE.tar.gz DIR           将DIR打包为FILE.tar.gz文件
 zip -r FILE.zip FILE1 FILE2 DIR     将FILE1,FILE2,DIR 同时打包为FILE.zip文件
+...
 
 解压
 unzip FILE.zip        解压FILE.zip
@@ -92,6 +96,7 @@ unrar x FILE.rar      解压FILE.rar
 tar -xvf FILE.tar -C DIR     解压FILE.rar到目录DIR
 tar -xvfj FILE.tar.bz2       解压FILE.tar.gz2
 tar -xvfz FILE.tar.gz        解压FILE.tar.gz
+...
 ```
 
 ## 软件安装
@@ -110,6 +115,7 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
       ```
 
  - 已经安装在系统中的包
+
     安装软件前可先用如下命令查看软件是否已经由系统管理员安装：
     ```
     module avail
@@ -129,6 +135,7 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
     which PACKAGE    显示一个可执行文件PACKAGE的完整路径
     ```
  - C/C++ 程序
+
     假定软件安装在指定的目录`~/bin`中，常见的程序安装步骤如下：
     ```
     wget http://www.best-software-ever.com/thesis-in-a-box.tar.gz      下载软件
@@ -143,6 +150,7 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
     注：以上是一般的C/C++包安装流程，解压缩文件后往往有README或INSTALL文件，可以先细读，确保上述过程是正确的，有时安装前需要load 一些安装好的包如`gcc`等。此外，上述流程会把二进制文件安装在`~/bin`，如果这个软件需要安装文件到`include/`或者`lib/`，则需要询问全局安装到系统目录下。
 
  - Java 程序
+
     JAVA程序的安装相对简单，因为Java本身是跨平台兼容的。Java在计算机和程序之间创造了一层Java虚拟机（Java virtual machine, JVM），使得任何Java可执行文件(`.jar`)都可以运行，只要有`.jar`文件就可以无需编译，在几乎任何平台运行。以`BEAGLE`为例：
     ```
     wget http://faculty.washington.edu/browning/beagle/beagle.jar   下载BEAGLE
@@ -155,6 +163,7 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
     即可生成`.jar`文件。`ant`（相当于`make`）的更多用法参考http://ant.apache.org/manual/tutorial-HelloWorldWithAnt.html。
 
  - Github 包
+
     Github包和其他软件不同在于获取方式，只需要克隆（clone)和下载zip包即可，安装方式需参考解压后的安装指引文件，一般在`README.md`。如果Github包更新版本，需要将之前的zip包删除，重新下载安装。举例说明安装PACKAGE包：
     ```
     cd ~/softwares    将zip包下载到指定目录，如softwares目录下
