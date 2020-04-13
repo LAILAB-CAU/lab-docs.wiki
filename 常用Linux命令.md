@@ -62,6 +62,8 @@ sed   查找，替换，限制搜索行范围等
 ## 文件下载
 ```
 wget URL   下载URL中的文件，如wget http://molpopgen.org/software/msstats/msstats-0.3.1.tar.gz 为下载名为msstats-0.3.1.tar.gz的压缩包
+curl 
+...
 ```
 注：对于特大文件的下载，查看相应平台详细介绍，可能有快捷通道。
 
@@ -164,7 +166,7 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
 
  - Github 包
 
-    Github包和其他软件不同在于获取方式，只需要克隆（clone)和下载zip包即可，安装方式需参考解压后的安装指引文件，一般在`README.md`。如果Github包更新版本，需要将之前的zip包删除，重新下载安装。举例说明安装PACKAGE包：
+    Github包和其他软件不同在于获取方式，只需要克隆（clone）和下载zip包即可，安装方式需参考解压后的安装指引文件，一般在`README.md`。如果Github包更新版本，需要将之前的zip包删除，重新下载安装。举例说明安装PACKAGE包：
     ```
     cd ~/softwares    将zip包下载到指定目录，如softwares目录下
 
