@@ -36,10 +36,10 @@ rm FILE     删除一个叫FILE的文件
 cp FILE1 FILE2     创建文件FILE2，并将FILE1的内容复制到其中
 ln -s FILE LINK    创建一个指向FILE文件的软链接LINK
 ln FILE LINK       创建一个指向FILE文件的物理链接LINK 
-less FILE		   查看FILE内容
+less FILE          查看FILE内容
 more FILE          查看长文件FILE内容
-head FILE	       输出文件前10行
-tail FILE		   输出文件末10行
+head FILE          输出文件前10行
+tail FILE          输出文件末10行
 cat FILE1 FILE2    将FILE2内容粘贴到FILE1所有行下面，输出
 paste FILE1 FILE2  将FILE2内容粘贴到FILE1所有列后面，输出
 sort -k2 FILE      将FILE按第二列排序
@@ -59,13 +59,9 @@ sed   查找，替换，限制搜索行范围等
 
 ## 文件下载
 ```
-wget
-curl 
-
+wget URL   下载URL中的文件，如wget http://molpopgen.org/software/msstats/msstats-0.3.1.tar.gz 为下载名为msstats-0.3.1.tar.gz的压缩包
 ```
 注：对于特大文件的下载，查看相应平台详细介绍，可能有快捷通道。
-
-
 
 ## 文件传输
 ```
@@ -99,17 +95,34 @@ tar -xvfz FILE.tar.gz        解压FILE.tar.gz
 ```
 
 ## 软件安装
-```
-yum install PACKAGE    下载并安装PACKAGE包（Fedora, RedHat及类似系统）
-rpm -ivh PACKAGE.rpm   安装一个rpm包（Fedora, RedHat及类似系统）
-apt-get install PACKAGE   安装或更新一个PACKAGE包（Debian, Ubutnu已经类似系统）
-dpkg -i PACKAGE.deb    安装或更新一个PACKAGE deb包（Debian, Ubutnu已经类似系统）
-which PACKAGE    显示一个可执行文件PACKAGE的完整路径
-```
+软件的安装根据软件的来源不一，安装方式迥异。常见的来源包括系统库，C/C++程序, JAVA程序，Github包，已经安装在系统中的和已编译好的可执行文件。
+
+ - 已编译好的可执行文件
+ 实验室软件硬盘中积累了许多玉米基因组学领域常用软件的可执行文件，如果版本合适，可直接上传到HPC服务器中。目前已存的软件列表如下
+  ```
+
+  ```
+ 拷贝后的可执行文件往往需修改权限，注意调用PROGRAM的时候，需指定PROGRAM所在的绝对目录~/DIR。
+  ```
+  chmod +x ~/DIR/PROGRAM
+  ~/DIR/PROGRAM --help
+  ```
+
+ - 系统库
+    ```
+    yum install PACKAGE    下载并安装PACKAGE包（Fedora, RedHat及类似系统）
+    rpm -ivh PACKAGE.rpm   安装一个rpm包（Fedora, RedHat及类似系统）
+    apt-get install PACKAGE   安装或更新一个PACKAGE包（Debian, Ubutnu已经类似系统）
+    dpkg -i PACKAGE.deb    安装或更新一个PACKAGE deb包（Debian, Ubutnu已经类似系统）
+    which PACKAGE    显示一个可执行文件PACKAGE的完整路径
+    ```
+ - C/C++ 程序
 
 ## 更多资源
 
 Linux系统的使用是一个常用常学的过程，一开始可以系统学习基本的命令，使用过程中多用搜索引擎，多总结。下面是初学者的一些免费课程和网站：
+
 http://www.magedu.com/74163.html
+
 http://c.biancheng.net/linux/
 
