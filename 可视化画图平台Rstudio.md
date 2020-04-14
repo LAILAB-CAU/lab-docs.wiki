@@ -4,4 +4,5 @@
 
 ## 安装R和Rstudio
 
-网上资源很多，推荐一个安装R和Rstudio的流程（https://www.jianshu.com/p/426734d9517d）和Rstudio的使用（https://www.jianshu.com/p/132919ca2ca9）。
+网上资源很多，推荐一个安装R和Rstudio的流程（https://www.jianshu.com/p/426734d9517d）
+以及Rstudio的使用（https://www.jianshu.com/p/132919ca2ca9）。
