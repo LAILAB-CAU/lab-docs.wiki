@@ -93,18 +93,65 @@ fig = fig +theme(legend.position = c(0.75,0.85),
                  axis.text.y = element_text(size=base_size, colour = "black"),
                  plot.margin = margin(-0.5, 0, -0.4, 0, "cm"),                 
                  axis.title=element_text(size=base_size)) 
-
-
+fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" height="200">
 
 
 ## 箱图box plot
+```
+head(y)
+  variable  value
+1 Deletion 25.301
+2 Deletion 29.800
+3 Deletion 20.450
+
+fig <- ggplot(y, aes(x=variable, y=value, color=variable)) + 
+  scale_color_manual(values=c("#E69F00", "#56B4E9")) +
+  geom_boxplot(width=0.1) +
+  labs(title="",x="SV type", y = expression(paste("Number of SVs (x", 10^{3}, ")")))
+
+fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(), 
+        panel.background = element_blank(), 
+        legend.position = "none",
+        axis.text.x = element_text(size=base_size,colour = "black"),  
+        axis.text.y = element_text(size=base_size, colour = "black"),
+        axis.title=element_text(size=base_size))
+fig
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_boxplot.jpg" width="250">
 
 ## 密度图density plot
 
-## 柱状图histogram
+## 柱状图bar plot
 
 ## Violin plot
+```
+head(y)
+  variable  value
+1 Deletion 25.301
+2 Deletion 29.800
+3 Deletion 20.450
+
+fig <- ggplot(y, aes(x=variable, y=value, color=variable)) + 
+  scale_color_manual(values=c("#E69F00", "#56B4E9")) +
+  geom_violin(trim=FALSE, fill="white") + 
+  geom_boxplot(width=0.1) +
+  labs(title="",x="SV type", y = expression(paste("Number of SVs (x", 10^{3}, ")")))
+
+fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(), 
+        panel.background = element_blank(), 
+        legend.position = "none",
+        axis.text.x = element_text(size=base_size,colour = "black"),  
+        axis.text.y = element_text(size=base_size, colour = "black"),
+        axis.title=element_text(size=base_size))
+fig
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_violin.jpg" width="250">
+
 
 ## 热图heatmap
