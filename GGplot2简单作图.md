@@ -27,7 +27,7 @@ p <- ggplot(ibs, aes(x = SNP_based_IBS, y = DEL)) + geom_point() +
         plot.margin = margin(0.3, 0.4, 0.3, 0.3, "cm"))
 p
 ```
-![scatterplot](https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count.jpg = 250x)
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count.jpg" width="48">
 
 添加回归线，看x轴变量和y变量的相关性及显著性。
 ```
