@@ -3,7 +3,8 @@
  - 搜索引擎
 
 画图基本公式如下：
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/basic_formula.PNG" width="250">
+
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/basic_formula.PNG" width="500">
 
 ## 散点图scatter plot
 
