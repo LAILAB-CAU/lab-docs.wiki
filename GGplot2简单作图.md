@@ -35,6 +35,15 @@ p
 
 添加回归线，看x轴变量和y变量的相关性及显著性。
 ```
+lm_eqn <- function(df, y, x){
+    formula = as.formula(sprintf('%s ~ %s', y, x))
+    m <- lm(formula, data=df);
+    eq <- substitute(~~italic(R)^2~"="~r2*","~~italic(p_value)~"="~pvalue, 
+     list(r2 = format(summary(m)$r.squared, digits = 3),
+         pvalue = format(summary(m)$coefficients[2,'Pr(>|t|)'], digits=1)))
+    as.character(as.expression(eq));                 
+}
+
 p <- p + geom_text(x=0.15,y=3000,
                    label=lm_eqn(ibs, "DEL", "SNP_based_IBS"),
                    color='blue',parse=T) +
@@ -66,7 +75,7 @@ fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases.jpg" height="200">
 
-折线图中有多个group，且x轴为不连续的变量。
+折线图中有多个groups，且x轴为不连续的变量。
 ```
 head(y)
   sampleName    variable    value sampleName_new
@@ -123,10 +132,6 @@ fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_boxplot.jpg" width="250">
 
-## 密度图density plot
-
-## 柱状图bar plot
-
 ## Violin plot
 ```
 head(y)
@@ -152,6 +157,75 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
 fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_violin.jpg" width="250">
+
+## 密度图density plot
+
+多个groups的密度图
+```
+head(df)
+   identity    type
+1 0.8878083 HAC_raw
+2 0.8330756 HAC_raw
+3 0.8005785 HAC_raw
+
+fig <- ggplot(df, aes(identity, color=type)) + 
+  geom_density(aes(y = ..density..)) + 
+  ylab("Density") + 
+  xlab("Identity") + 
+  ggtitle("Mo17") +
+  xlim(0.7,1) +
+  theme(plot.title = element_text(hjust = 0.5), 
+      legend.position = c(0.3,0.75), 
+      legend.title = element_blank(),
+      legend.key.width = unit(0.2, "cm"),
+      legend.text=element_text(size=base_size),
+      axis.title=element_text(size = base_size),
+      panel.background = element_blank(), 
+      panel.grid.major = element_blank(), 
+      panel.grid.minor = element_blank(), 
+      panel.border = element_rect(colour = "black", fill=NA,size=1), 
+      axis.text.x = element_text(size=base_size), 
+      axis.text.y = element_text(colour="black",
+      size=base_size))
+fig
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode.jpg" width="250">
+多个groups的直方图
+```
+head(df)
+      type       value
+1 Deletion 0.079365079
+2 Deletion 0.014285714
+3 Deletion 0.009433962
+
+fig <- ggplot(df, aes(x = value, fill = type)) +
+  geom_histogram(binwidth = 0.05,aes(y=0.05*..density..), position = 'dodge') +   #这里0.05*..density.. 是因为binwidth=0.05,保证y轴的值对应每个group的proportion,是0和1间的数。
+  ylab("Proportion") +  
+  xlab("Supported rate") + 
+  ggtitle("106 materials") +
+  theme(plot.title = element_text(hjust = 0.5),
+      legend.direction = "horizontal",
+      legend.position = c(0.5,0.8), 
+      legend.title = element_blank(),
+      axis.title=element_text(size = base_size),
+      panel.background = element_blank(), 
+      panel.grid.major = element_blank(), 
+      panel.grid.minor = element_blank(), 
+      axis.line = element_line(colour = "black",size=1), 
+      axis.text.x = element_text(size=base_size), 
+      axis.text.y = element_text(colour="black",
+      size=base_size))
+fig
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/supported_materials_histogram.jpg" width="250">
+
+
+
+
+
+## 柱状图bar plot
+
+## 韦恩图venn diagram
 
 
 ## 热图heatmap
