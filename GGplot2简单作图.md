@@ -221,13 +221,12 @@ fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode_histogram.jpg" width="250">
 
-
-
-
-
 ## 柱状图bar plot
+
+保证例子中是有显示显著水平的
 
 ## 韦恩图venn diagram
 
 
 ## 热图heatmap
+
