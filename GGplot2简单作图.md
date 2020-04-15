@@ -2,6 +2,9 @@
  - Cheet sheet at: https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf
  - 搜索引擎
 
+画图基本公式如下：
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/basic_formula.PNG" width="250">
+
 ## 散点图scatter plot
 
 ```
@@ -31,15 +34,16 @@ p
 
 添加回归线，看x轴变量和y变量的相关性及显著性。
 ```
-p <- p + geom_text(x=0.15,y=3000,label=lm_eqn(ibs, "DEL", "SNP_based_IBS"),color='blue',parse=T) +
+p <- p + geom_text(x=0.15,y=3000,
+                   label=lm_eqn(ibs, "DEL", "SNP_based_IBS"),
+                   color='blue',parse=T) +
   geom_smooth(method='lm') 
 p
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count_add_regression.jpg" width="250">
 
-
-
 ## 折线图curve plot
+
 
 ## 箱图box plot
 
