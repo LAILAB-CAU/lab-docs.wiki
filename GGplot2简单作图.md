@@ -25,8 +25,17 @@ p <- ggplot(ibs, aes(x = SNP_based_IBS, y = DEL)) + geom_point() +
         axis.text.y = element_text(colour="black",size=base_size), 
         plot.title = element_text(size = base_size, hjust = 0.5), 
         plot.margin = margin(0.3, 0.4, 0.3, 0.3, "cm"))
+p
 ```
-![HPC结构示意图](https://github.com/LAILAB-CAU/lab-docs/blob/master/images/%E9%AB%98%E6%80%A7%E8%83%BD%E7%B3%BB%E7%BB%9F%E7%AE%80%E5%9B%BE.png)
+![scatterplot](https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count.jpg)
+
+添加回归线，看x轴变量和y变量的相关性及显著性。
+```
+p <- p + geom_text(x=0.15,y=3000,label=lm_eqn(ibs, "DEL", "SNP_based_IBS"),color='blue',parse=T) +
+  geom_smooth(method='lm') 
+p
+```
+![scatterplot_add_regression](https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count_add_regression.jpg)
 
 
 
