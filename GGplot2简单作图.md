@@ -190,6 +190,7 @@ fig <- ggplot(df, aes(identity, color=type)) +
 fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode.jpg" width="250">
+
 多个groups的直方图
 ```
 head(df)
