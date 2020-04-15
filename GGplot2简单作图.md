@@ -64,7 +64,7 @@ fig = fig +theme(panel.border = element_rect( fill = NA, colour = "black", size 
                  panel.background = element_blank())
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases.jpg" height="200">
 
 折线图中有多个group，且x轴为不连续的变量。
 ```
@@ -86,7 +86,7 @@ fig = fig +theme(legend.position = c(0.75,0.85),
                  panel.grid.minor = element_blank(), 
                  panel.background = element_blank(), 
                  legend.title = element_blank(),
-                 legend.text=element_text(size=base_size)，
+                 legend.text=element_text(size=base_size),
                  legend.key = element_blank(), 
                  legend.direction = "horizontal", 
                  axis.text.x = element_text(angle = 90,size=10, hjust = 0.3, vjust=0.5, colour = "black") ,
@@ -96,7 +96,7 @@ fig = fig +theme(legend.position = c(0.75,0.85),
 
 
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" height="200">
 
 
 ## 箱图box plot
