@@ -185,8 +185,7 @@ fig <- ggplot(df, aes(identity, color=type)) +
       panel.grid.minor = element_blank(), 
       panel.border = element_rect(colour = "black", fill=NA,size=1), 
       axis.text.x = element_text(size=base_size), 
-      axis.text.y = element_text(colour="black",
-      size=base_size))
+      axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
 <img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode.jpg" width="250">
@@ -194,31 +193,33 @@ fig
 多个groups的直方图
 ```
 head(df)
-      type       value
-1 Deletion 0.079365079
-2 Deletion 0.014285714
-3 Deletion 0.009433962
+   identity    type
+1 0.8878083 HAC_raw
+2 0.8330756 HAC_raw
+3 0.8005785 HAC_raw
 
-fig <- ggplot(df, aes(x = value, fill = type)) +
-  geom_histogram(binwidth = 0.05,aes(y=0.05*..density..), position = 'dodge') +   #这里0.05*..density.. 是因为binwidth=0.05,保证y轴的值对应每个group的proportion,是0和1间的数。
-  ylab("Proportion") +  
-  xlab("Supported rate") + 
-  ggtitle("106 materials") +
-  theme(plot.title = element_text(hjust = 0.5),
-      legend.direction = "horizontal",
-      legend.position = c(0.5,0.8), 
+fig <- ggplot(df, aes(identity, fill=type)) + 
+  geom_histogram(binwidth = 0.05,aes(y=0.05*..density..), position = 'dodge') + 
+    # 这里0.05*..density.. 是因为binwidth=0.05,保证y轴的值对应每个group的proportion,是0和1间的数。
+  ylab("Proportion") + 
+  xlab("Identity") + 
+  ggtitle("Mo17") +
+  xlim(0.7,1) +
+  theme(plot.title = element_text(hjust = 0.5), 
+      legend.position = c(0.3,0.75), 
       legend.title = element_blank(),
+      legend.key.width = unit(0.2, "cm"),
+      legend.text=element_text(size=base_size),
       axis.title=element_text(size = base_size),
       panel.background = element_blank(), 
       panel.grid.major = element_blank(), 
       panel.grid.minor = element_blank(), 
-      axis.line = element_line(colour = "black",size=1), 
+      axis.line = element_line(colour = "black",size=1),
       axis.text.x = element_text(size=base_size), 
-      axis.text.y = element_text(colour="black",
-      size=base_size))
+      axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/supported_materials_histogram.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode_histogram.jpg" width="250">
 
 
 
