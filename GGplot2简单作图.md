@@ -45,6 +45,59 @@ p
 
 ## 折线图curve plot
 
+折线图中只有一个group，x轴为连续变量。
+```
+head(sub_df)
+  sampleID Total_Bases Pass_Bases Corrected_Bases
+1 B073            77.8       56.6            70.3
+2 C002            76.4       60.1            70.7
+3 C003            82.0       60.5            70.8
+
+fig <- ggplot(sub_df, aes(Pass_Bases,Corrected_Bases)) + 
+  geom_line() + 
+  geom_point() + 
+  labs(title="", x=expression(paste("Pass bases (x", 10^{9}, ")")), y =expression(paste("Corrected bases (x", 10^{9}, ")")))
+
+fig = fig +theme(panel.border = element_rect( fill = NA, colour = "black", size = 1), 
+                 panel.grid.major = element_blank(),
+                 panel.grid.minor = element_blank(), 
+                 panel.background = element_blank())
+fig
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases.jpg" width="250">
+
+折线图中有多个group，且x轴为不连续的变量。
+```
+head(y)
+  sampleName    variable    value sampleName_new
+1        B73 Total_Bases 77.81782            B73
+2       E600 Total_Bases 76.40795           E600
+3       D619 Total_Bases 82.04591           D619
+
+fig <-  ggplot(y, aes(x=sampleName_new, y=value, group=variable, colour=variable)) + 
+  geom_line(size = 0.5) + 
+  geom_point(aes(shape=variable),size = 1) + 
+  labs(title="", x="", y =expression(paste("Base count (x", 10^{9}, ")"))) +
+  geom_hline(yintercept=70, linetype="dashed", color = "black")
+
+fig = fig +theme(legend.position = c(0.75,0.85),
+                 panel.border = element_rect( fill = NA, colour = "black", size = 1),
+                 panel.grid.major = element_blank(),
+                 panel.grid.minor = element_blank(), 
+                 panel.background = element_blank(), 
+                 legend.title = element_blank(),
+                 legend.text=element_text(size=base_size)，
+                 legend.key = element_blank(), 
+                 legend.direction = "horizontal", 
+                 axis.text.x = element_text(angle = 90,size=10, hjust = 0.3, vjust=0.5, colour = "black") ,
+                 axis.text.y = element_text(size=base_size, colour = "black"),
+                 plot.margin = margin(-0.5, 0, -0.4, 0, "cm"),                 
+                 axis.title=element_text(size=base_size)) 
+
+
+```
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" width="250">
+
 
 ## 箱图box plot
 
