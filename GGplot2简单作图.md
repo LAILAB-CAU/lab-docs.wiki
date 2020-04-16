@@ -1,6 +1,6 @@
 ﻿ggplot2使用过程中的常用资源：
  - Cheet sheet at: https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf
- - 示例：http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html#Jitter%20Plot
+ - 丰富示例：http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html#Jitter%20Plot
  - 搜索引擎
 
 画图基本公式如下：
@@ -121,7 +121,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="300">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="350">
 
 ## Violin plot
 ```
@@ -141,7 +141,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="300">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="350">
 
 ## 密度图density plot
 
@@ -170,21 +170,14 @@ fig
 
 多个groups的直方图
 ```
-head(df)
-   identity    type
-1 0.8878083 HAC_raw
-2 0.8330756 HAC_raw
-3 0.8005785 HAC_raw
-
-fig <- ggplot(df, aes(identity, fill=type)) + 
-  geom_histogram(binwidth = 0.05,aes(y=0.05*..density..), position = 'dodge') + 
-    # 这里0.05*..density.. 是因为binwidth=0.05,保证y轴的值对应每个group的proportion,是0和1间的数。
+fig <- ggplot(mpg, aes(cty, fill=factor(cyl))) + 
+  geom_histogram(binwidth = 1,aes(y=1*..density..), position = 'dodge') + 
+    # 这里1*..density.. 是因为binwidth=1,保证y轴的值对应每个group的proportion,是0和1间的数。
   ylab("Proportion") + 
-  xlab("Identity") + 
-  ggtitle("Mo17") +
-  xlim(0.7,1) +
+  xlab("cty") + 
+  ggtitle("City Mileage Grouped by Number of cylinders") +
   theme(plot.title = element_text(hjust = 0.5), 
-      legend.position = c(0.3,0.75), 
+      legend.position = c(0.7,0.75), 
       legend.title = element_blank(),
       legend.key.width = unit(0.2, "cm"),
       legend.text=element_text(size=base_size),
