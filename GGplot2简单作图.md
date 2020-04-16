@@ -1,5 +1,6 @@
 ﻿ggplot2使用过程中的常用资源：
  - Cheet sheet at: https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf
+ - 示例：http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html#Jitter%20Plot
  - 搜索引擎
 
 画图基本公式如下：
@@ -11,15 +12,17 @@
 ```
 library(ggplot2)
 rm(list = ls())
-base_size = 14
-head(ibs)
-      SampleName SV_based_IBS SNP_based_IBS    SV   DEL   INS
-    1 77                0.150         0.204 50828 33894 16934
-    2 411               0.136         0.215 46638 31123 15515
-    3 707               0.159         0.220 54447 36227 18220
+data(mpg)  # load mpg dataset
+head(mpg)
+  manufacturer model displ  year   cyl trans      drv     cty   hwy fl    class  
+1 audi         a4      1.8  1999     4 auto(l5)   f        18    29 p     compact
+2 audi         a4      1.8  1999     4 manual(m5) f        21    29 p     compact
+3 audi         a4      2    2008     4 manual(m6) f        20    31 p     compact
 
-p <- ggplot(ibs, aes(x = SNP_based_IBS, y = DEL)) + geom_point() +
-   labs(title = "", x = "SNP-based IBS distance", y = "Number of deletions") + 
+base_size = 14
+
+p <- ggplot(mpg, aes(x = cty, y = hwy)) + geom_point() +
+   labs(title = "", x = "cty", y = "hwy") + 
    theme(axis.title=element_text(size = base_size),
         panel.background = element_blank(), 
         panel.grid.major = element_blank(), 
@@ -31,7 +34,7 @@ p <- ggplot(ibs, aes(x = SNP_based_IBS, y = DEL)) + geom_point() +
         plot.margin = margin(0.3, 0.4, 0.3, 0.3, "cm"))
 p
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot.jpg" width="250">
 
 添加回归线，看x轴变量和y变量的相关性及显著性。
 ```
@@ -44,28 +47,22 @@ lm_eqn <- function(df, y, x){
     as.character(as.expression(eq));                 
 }
 
-p <- p + geom_text(x=0.15,y=3000,
-                   label=lm_eqn(ibs, "DEL", "SNP_based_IBS"),
+p <- p + geom_text(x=25,y=15,
+                   label=lm_eqn(mpg, "cty", "hwy"),
                    color='blue',parse=T) +
   geom_smooth(method='lm') 
 p
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/IBS_distance_vs_DEL_count_add_regression.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot_add_regression.jpg" width="250">
 
 ## 折线图curve plot
 
 折线图中只有一个group，x轴为连续变量。
 ```
-head(sub_df)
-  sampleID Total_Bases Pass_Bases Corrected_Bases
-1 B073            77.8       56.6            70.3
-2 C002            76.4       60.1            70.7
-3 C003            82.0       60.5            70.8
-
-fig <- ggplot(sub_df, aes(Pass_Bases,Corrected_Bases)) + 
+fig <- ggplot(mtcars, aes(mpg,qsec)) + 
   geom_line() + 
   geom_point() + 
-  labs(title="", x=expression(paste("Pass bases (x", 10^{9}, ")")), y =expression(paste("Corrected bases (x", 10^{9}, ")")))
+  labs(title="", x=expression(paste("mpg (x", 10^{9}, ")")), y =expression(paste("qsec (x", 10^{9}, ")")))
 
 fig = fig +theme(panel.border = element_rect( fill = NA, colour = "black", size = 1), 
                  panel.grid.major = element_blank(),
@@ -73,7 +70,7 @@ fig = fig +theme(panel.border = element_rect( fill = NA, colour = "black", size 
                  panel.background = element_blank())
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases.jpg" height="200">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/curve_plot.jpg" height="200">
 
 折线图中有多个groups，且x轴为不连续的变量。
 ```
@@ -109,16 +106,10 @@ fig
 
 ## 箱图box plot
 ```
-head(y)
-  variable  value
-1 Deletion 25.301
-2 Deletion 29.800
-3 Deletion 20.450
-
-fig <- ggplot(y, aes(x=variable, y=value, color=variable)) + 
-  scale_color_manual(values=c("#E69F00", "#56B4E9")) +
-  geom_boxplot(width=0.1) +
-  labs(title="",x="SV type", y = expression(paste("Number of SVs (x", 10^{3}, ")")))
+fig <- ggplot(mpg, aes(x=class, y=cty, color=class)) + 
+  scale_color_manual(values=c("#E41A1C", "#377EB8", "#4DAF4A", "#984EA3", "#FF7F00", "#FFFF33", "#A65628")) +
+  geom_boxplot() +
+  labs(title="",x="class", y = "cty")
 
 fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         panel.grid.major = element_blank(),
@@ -130,21 +121,15 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_boxplot.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="250">
 
 ## Violin plot
 ```
-head(y)
-  variable  value
-1 Deletion 25.301
-2 Deletion 29.800
-3 Deletion 20.450
-
-fig <- ggplot(y, aes(x=variable, y=value, color=variable)) + 
-  scale_color_manual(values=c("#E69F00", "#56B4E9")) +
+fig <- ggplot(mpg, aes(x=class, y=cty, color=class)) + 
+  scale_color_manual(values=c("#E41A1C", "#377EB8", "#4DAF4A", "#984EA3", "#FF7F00", "#FFFF33", "#A65628")) +
   geom_violin(trim=FALSE, fill="white") + 
   geom_boxplot(width=0.1) +
-  labs(title="",x="SV type", y = expression(paste("Number of SVs (x", 10^{3}, ")")))
+  labs(title="",x="class", y = "cty")
 
 fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         panel.grid.major = element_blank(),
@@ -156,26 +141,19 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/DEL_INS_count_violin.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="250">
 
 ## 密度图density plot
 
 多个groups的密度图
 ```
-head(df)
-   identity    type
-1 0.8878083 HAC_raw
-2 0.8330756 HAC_raw
-3 0.8005785 HAC_raw
-
-fig <- ggplot(df, aes(identity, color=type)) + 
+fig <- ggplot(mpg, aes(cty, color=factor(cyl))) + 
   geom_density(aes(y = ..density..)) + 
   ylab("Density") + 
-  xlab("Identity") + 
-  ggtitle("Mo17") +
-  xlim(0.7,1) +
+  xlab("cty") + 
+  ggtitle("City Mileage Grouped by Number of cylinders") +
   theme(plot.title = element_text(hjust = 0.5), 
-      legend.position = c(0.3,0.75), 
+      legend.position = c(0.7,0.75), 
       legend.title = element_blank(),
       legend.key.width = unit(0.2, "cm"),
       legend.text=element_text(size=base_size),
@@ -188,7 +166,7 @@ fig <- ggplot(df, aes(identity, color=type)) +
       axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/density_plot.jpg" width="250">
 
 多个groups的直方图
 ```
@@ -219,7 +197,7 @@ fig <- ggplot(df, aes(identity, fill=type)) +
       axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/hac_vs_fast_mode_histogram.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/histogram.jpg" width="250">
 
 ## 柱状图bar plot
 
