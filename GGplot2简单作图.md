@@ -121,7 +121,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="350">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" height="300">
 
 ## Violin plot
 ```
@@ -141,7 +141,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="350">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" height="300">
 
 ## 密度图density plot
 
