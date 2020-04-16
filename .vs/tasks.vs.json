@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-常用Linux命令",
+      "appliesTo": "常用Linux命令.md",
+      "type": "launch"
+    }
+  ]
+}

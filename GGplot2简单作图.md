@@ -5,7 +5,7 @@
 
 画图基本公式如下：
 
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/basic_formula.PNG" width="500">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/basic_formula.PNG" width="400">
 
 ## 散点图scatter plot
 
@@ -34,7 +34,7 @@ p <- ggplot(mpg, aes(x = cty, y = hwy)) + geom_point() +
         plot.margin = margin(0.3, 0.4, 0.3, 0.3, "cm"))
 p
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot.jpg" width="300">
 
 添加回归线，看x轴变量和y变量的相关性及显著性。
 ```
@@ -53,7 +53,7 @@ p <- p + geom_text(x=25,y=15,
   geom_smooth(method='lm') 
 p
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot_add_regression.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/scatter_plot_add_regression.jpg" width="300">
 
 ## 折线图curve plot
 
@@ -70,7 +70,7 @@ fig = fig +theme(panel.border = element_rect( fill = NA, colour = "black", size 
                  panel.background = element_blank())
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/curve_plot.jpg" height="200">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/curve_plot.jpg" height="300">
 
 折线图中有多个groups，且x轴为不连续的变量。
 ```
@@ -101,7 +101,7 @@ fig = fig +theme(legend.position = c(0.75,0.85),
                  axis.title=element_text(size=base_size)) 
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" height="200">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/sequenced_bases_multiple_group.jpg" height="300">
 
 
 ## 箱图box plot
@@ -121,7 +121,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/box_plot.jpg" width="300">
 
 ## Violin plot
 ```
@@ -141,7 +141,7 @@ fig <- fig + theme(axis.line = element_line(colour = "black",size=1),
         axis.title=element_text(size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/violin_plot.jpg" width="300">
 
 ## 密度图density plot
 
@@ -166,7 +166,7 @@ fig <- ggplot(mpg, aes(cty, color=factor(cyl))) +
       axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/density_plot.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/density_plot.jpg" width="300">
 
 多个groups的直方图
 ```
@@ -197,7 +197,7 @@ fig <- ggplot(df, aes(identity, fill=type)) +
       axis.text.y = element_text(colour="black", size=base_size))
 fig
 ```
-<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/histogram.jpg" width="250">
+<img src="https://github.com/LAILAB-CAU/lab-docs/blob/master/images/rstudio_demo/histogram.jpg" width="300">
 
 ## 柱状图bar plot
 
