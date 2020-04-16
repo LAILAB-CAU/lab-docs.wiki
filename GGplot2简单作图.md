@@ -1,6 +1,6 @@
 ﻿ggplot2使用过程中的常用资源：
  - Cheet sheet at: https://rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf
- - 丰富示例：http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html#Jitter%20Plot
+ - 丰富示例：http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html#top
  - 搜索引擎
 
 画图基本公式如下：
